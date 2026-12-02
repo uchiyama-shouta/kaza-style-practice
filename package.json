@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@kaze-style/next-plugin": "0.17.1",
-    "@next/bundle-analyzer": "13.4.4",
+    "@next/bundle-analyzer": "13.5.11",
     "@tsconfig/node16-strictest-esm": "1.0.3",
     "@types/node": "18.16.15",
     "@types/react": "18.2.7",
